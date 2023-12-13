@@ -1,1 +1,1 @@
-![UML class](https://github.com/benjaminlau-12/soundsync-react-web-app/assets/52709255/3109895d-86f2-4719-8663-27c0fbaa4237)
+![UML class (1)](https://github.com/benjaminlau-12/soundsync-react-web-app/assets/52709255/0ecccce1-d4d3-4edf-9620-86d947fe0753)
